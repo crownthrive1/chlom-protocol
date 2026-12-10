@@ -2,8 +2,8 @@
   "source": "U.S. Treasury / OFAC Sanctions List Service",
   "dataset": "Specially Designated Nationals (SDN) \u2014 Advanced XML",
   "source_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN_ADVANCED.XML",
-  "sha256": "dcf6574bd0fd8e922df1e5ad7710a4effb085048aff8c6fd71539d8e63b45321",
+  "sha256": "fb8c9b879c07a14b48b10086037f3c21bca42621661a4508e3669bc2403a098a",
   "published_date": null,
-  "checked_at_utc": "2026-12-08T18:21:18.270556+00:00",
+  "checked_at_utc": "2026-12-10T02:58:47.112085+00:00",
   "changed_since_last_check": true
 }

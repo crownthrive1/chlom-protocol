@@ -1,9 +1,9 @@
 {
   "automatic_sanctions_determination": false,
   "dataset": "Specially Designated Nationals (SDN) \u2014 Advanced XML",
-  "dataset_sha256": "6bd2972b60f5a2c606e533641d130f490489f2c2197e5cbf95f88132c0f1d418",
-  "detected_at_utc": "2026-12-10T22:38:47.110925+00:00",
-  "detection_run": "https://github.com/crownthrive1/chlom-protocol/actions/runs/48664425626",
+  "dataset_sha256": "bcc8a793ea491e9dded27f04ae93782cf7e9b10f508db6b35b19235af7f4d5f7",
+  "detected_at_utc": "2026-12-16T08:31:38.055014+00:00",
+  "detection_run": "https://github.com/crownthrive1/chlom-protocol/actions/runs/49754111769",
   "human_review_required": true,
   "note": "A source-feed change is a compliance review signal only. It is not an automatic sanctions determination about any person, customer, transaction, or asset.",
   "published_date": null,
